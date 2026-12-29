@@ -1,10 +1,16 @@
 # atlas-023-ca-72
 
-SPICE circuit-modeled 1970s monosynth/polysynth in Rust
+**Four poles** · Drive saw and pulse waves into a four-pole filter.
+
+![Atlas 023 Four poles CLAP editor with Saw, Detune, Resonance and Sweep controls](docs/screenshot.png)
+
+[More in Bass and leads](https://github.com/offlineartisan/gedk-atlas#bass-and-leads) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [idlefoundry/ca-72](https://github.com/idlefoundry/ca-72) (Apache-2.0) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — SPICE circuit-modeled 1970s monosynth/polysynth in Rust
 
 ## Download (Linux & macOS CLAP)
 
