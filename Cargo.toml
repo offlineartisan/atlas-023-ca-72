@@ -1,6 +1,6 @@
 [package]
 name = "atlas-023-ca-72"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "SPICE circuit-modeled 1970s monosynth/polysynth in Rust"
